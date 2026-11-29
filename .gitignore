@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Test execution output
+test-output/
+screenshots/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

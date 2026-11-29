@@ -23,6 +23,7 @@ public class BasePage {
         this.wait = new WebDriverWait(
                 driver,
                 Duration.ofSeconds( ConfigReader.getIntProperty("explicit.wait"))
+
         );
     }
 

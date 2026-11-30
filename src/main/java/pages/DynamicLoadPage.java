@@ -4,7 +4,6 @@ import org.openqa.selenium.By;
 
 public class DynamicLoadPage extends BasePage {
 
-    // Locators
     private final By example2Link =
             By.linkText("Example 2: Element rendered after the fact");
 
@@ -18,7 +17,6 @@ public class DynamicLoadPage extends BasePage {
             By.cssSelector("#finish h4");
 
 
-    // Click Example 2
     public DynamicLoadPage clickExample2() {
 
         click(example2Link);
@@ -27,7 +25,6 @@ public class DynamicLoadPage extends BasePage {
     }
 
 
-    // Click Start
     public DynamicLoadPage clickStart() {
 
         click(startButton);
@@ -36,7 +33,6 @@ public class DynamicLoadPage extends BasePage {
     }
 
 
-    // Wait for loading to finish
     public DynamicLoadPage waitForLoadingToFinish() {
 
         wait.until(
@@ -48,7 +44,6 @@ public class DynamicLoadPage extends BasePage {
     }
 
 
-    // Get displayed result
     public String getLoadedText() {
 
         return getText(finishText);

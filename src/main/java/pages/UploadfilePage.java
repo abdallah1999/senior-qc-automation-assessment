@@ -55,10 +55,6 @@ public class UploadfilePage extends BasePage {
     }
 
 
-    public boolean isUploadSuccessful() {
 
-        return isDisplayed(uploadedFileName)
-                && getSuccessMessage().equals("File Uploaded!");
-    }
 
 }
